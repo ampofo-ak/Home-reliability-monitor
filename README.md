@@ -426,17 +426,9 @@ Solution:
 
 The IAM user was granted only `cloudwatch:PutMetricData`.
 
-### No Root Credentials
-
-The AWS root account was not used for local script execution.
-
 ### Secure Credential Handling
 
 AWS credentials were configured locally using AWS CLI and excluded from GitHub.
-
-### Cost Awareness
-
-The solution uses lightweight AWS services and avoids unnecessary infrastructure.
 
 ### Observability
 
